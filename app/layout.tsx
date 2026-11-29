@@ -113,6 +113,15 @@ export default async function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
+        {/* Vercel Web Analytics：脚本由 Vercel 部署同域下发（/_vercel/insights），
+            需在 Vercel 项目后台开启 Web Analytics 后才开始采集，无第三方 Cookie。 */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };",
+          }}
+        />
+        <script defer src="/_vercel/insights/script.js" />
       </body>
     </html>
   );
