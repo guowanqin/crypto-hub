@@ -2930,6 +2930,37 @@ export const TOOLS: ToolDef[] = [
                 tw: "這位博主更新勤、選品偏 AI 工具，適合當每日逛 GitHub 的入口：先看 Star、協議和最近更新時間再決定收不收；免費通道類專案可用性看上游，別當長期依賴。",
         },
   },
+  {
+    slug: "quantum-resistant",
+    name: { zh: "抗量子币种榜", en: "Quantum-Resistant Coins Board",
+    tw: "抗量子幣種榜" },
+    url: "https://18btc.cc/tool/quantum-resistant",
+    tags: ["market"],
+    addedAt: "2026-12-05",
+    type: "own",
+    embedded: true,
+    image: "/tools/quantum-resistant.webp",
+    oneLiner: {
+      zh: "核心定位：按 CoinGecko 抗量子分类列现价、市值与涨跌，范围口径全公开。",
+      en: "Every coin in CoinGecko's Quantum-Resistant category with price, market cap and 24h change — scope fully disclosed.",
+      tw: "核心定位：按 CoinGecko 抗量子分類列現價、市值與漲跌，範圍口徑全公開。",
+    },
+    detail: {
+      zh: "把 CoinGecko 归入 Quantum-Resistant（抗量子）分类的币种一次列全：现价、24 小时涨跌、市值与 24 小时成交量，顶部给出分类总市值，页面标注数据时间。数据由本站服务端从 CoinGecko 免费接口取回、缓存约 10 分钟；取数失败时回退最近一次快照并标注快照日期，不拿旧数字冒充实时。范围口径先说清：本榜成分与 CoinGecko 的分类完全一致，分类由 CoinGecko 维护、成分会调整；分类是行情站的编辑口径，不等于技术审计——某个项目有没有真正落地抗量子签名，和它在不在这个分类里是两回事，不要把上榜当成抗量子认证。本页只做数据整理与展示，不给买卖建议、目标价或收益承诺。",
+      en: "Every coin CoinGecko places in its Quantum-Resistant category on one board: current price, 24h change, market cap and 24h volume, with the category total on top and the data time stamped on the page. This site's server fetches the data from CoinGecko's free API and caches it for about 10 minutes; if the fetch fails it falls back to the most recent snapshot, labelled with its date — stale numbers are never dressed up as live. The scope, up front: the board's membership is exactly CoinGecko's category, which CoinGecko maintains and can change at any time. A category is a market-data site's editorial grouping, not a technical audit — whether a project has truly shipped quantum-resistant signatures and whether it sits in this category are two different questions, so never read a listing here as a quantum-resistance certification. This page only organises and displays data: no buy or sell advice, no price targets, no promises of returns.",
+      tw: "把 CoinGecko 歸入 Quantum-Resistant（抗量子）分類的幣種一次列全：現價、24 小時漲跌、市值與 24 小時成交量，頂部給出分類總市值，頁面標註資料時間。資料由本站服務端從 CoinGecko 免費介面取回、快取約 10 分鐘；取數失敗時回退最近一次快照並標註快照日期，不拿舊數字冒充實時。範圍口徑先說清：本榜成分與 CoinGecko 的分類完全一致，分類由 CoinGecko 維護、成分會調整；分類是行情站的編輯口徑，不等於技術審計——某個專案有沒有真正落地抗量子簽名，和它在不在這個分類裡是兩回事，不要把上榜當成抗量子認證。本頁只做資料整理與展示，不給買賣建議、目標價或收益承諾。",
+    },
+    audience: {
+      zh: "关注量子计算威胁叙事、想快速看清哪些币被主流行情站归入抗量子分类的投资者与研究者。",
+      en: "Investors and researchers following the quantum-computing threat narrative who want to see at a glance which coins a major market-data site groups as quantum-resistant.",
+      tw: "關注量子計算威脅敘事、想快速看清哪些幣被主流行情站歸入抗量子分類的投資者與研究者。",
+    },
+    take: {
+      zh: "量子叙事一热就有人乱贴标签：先对分类口径，再看价格，别被名单带偏。",
+      en: "When the quantum narrative heats up, labels get slapped on everything: check the category's scope first, then look at prices — don't let a list do your thinking.",
+      tw: "量子敘事一熱就有人亂貼標籤：先對分類口徑，再看價格，別被名單帶偏。",
+    },
+  },
   ];
 export const TOOL_MAP: Record<string, ToolDef> = Object.fromEntries(
   TOOLS.map((t) => [t.slug, t])
