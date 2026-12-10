@@ -19,7 +19,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { tag: tagId } = await params;
   const tag = getTag(tagId);
   if (!tag) return {};
-  const title = `${tag.name.zh}工具｜${SITE_NAME.zh}`;
+  // 标签名本身已含「工具」（如「安全工具」）时不再重复追加，避免「安全工具工具」
+  const title = `${tag.name.zh.endsWith("工具") ? tag.name.zh : `${tag.name.zh}工具`}｜${SITE_NAME.zh}`;
   const description = tag.seoDescription.zh;
   const path = `/tag/${tag.id}`;
   const count = toolsByTag(tag.id).length;
